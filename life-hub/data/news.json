@@ -1,96 +1,150 @@
 {
- "updated_at": "2026-12-15T16:25:58.060Z",
+ "updated_at": "2026-12-16T10:05:46.743Z",
  "ok": 14,
  "fail": 1,
  "items": [
   {
-   "title": "2万+大学生涌入CANN开源社区搞开发",
-   "link": "https://www.qbitai.com/2026/12/517230.html",
+   "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+   "link": "https://www.qbitai.com/2026/12/517454.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "调库侠的尽头是手搓算子",
-   "pub_date": "2026-12-14T08:29:25.000Z",
+   "summary": "商汤SenseNova 6.9 Flash",
+   "pub_date": "2026-12-15T13:06:02.000Z",
    "is_read": false
   },
   {
-   "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-   "link": "https://www.qbitai.com/2026/12/517224.html",
+   "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+   "link": "https://www.qbitai.com/2026/12/517395.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-   "pub_date": "2026-12-14T07:38:20.000Z",
+   "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+   "pub_date": "2026-12-15T11:05:05.000Z",
    "is_read": false
   },
   {
-   "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-   "link": "https://www.qbitai.com/2026/12/517194.html",
+   "title": "国产超节点，“旗舰”来了！",
+   "link": "https://www.qbitai.com/2026/12/517388.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "“智效比”是模型落地的关键",
-   "pub_date": "2026-12-14T07:28:29.000Z",
+   "summary": "单柜192卡全互连",
+   "pub_date": "2026-12-15T10:59:50.000Z",
    "is_read": false
   },
   {
-   "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-   "link": "https://www.qbitai.com/2026/12/517193.html",
+   "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+   "link": "https://www.qbitai.com/2026/12/517377.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-   "pub_date": "2026-12-14T07:27:50.000Z",
+   "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+   "pub_date": "2026-12-15T09:41:45.000Z",
    "is_read": false
   },
   {
-   "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-   "link": "https://www.qbitai.com/2026/12/517161.html",
+   "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+   "link": "https://www.qbitai.com/2026/12/517350.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-   "pub_date": "2026-12-14T07:20:58.000Z",
+   "summary": "",
+   "pub_date": "2026-12-15T08:49:21.000Z",
    "is_read": false
   },
   {
-   "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
-   "link": "https://www.qbitai.com/2026/12/517135.html",
+   "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+   "link": "https://www.qbitai.com/2026/12/517336.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "Infra要从GPU Maxxing转向Token Maxxing",
-   "pub_date": "2026-12-14T07:10:12.000Z",
+   "summary": "真机闭环决策迈入亚秒级",
+   "pub_date": "2026-12-15T08:30:13.000Z",
    "is_read": false
   },
   {
-   "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
-   "link": "https://www.qbitai.com/2026/12/517110.html",
+   "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+   "link": "https://www.qbitai.com/2026/12/517316.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "告别Session牢笼",
-   "pub_date": "2026-12-14T06:40:07.000Z",
+   "summary": "刚官宣超亿元融资就交卷",
+   "pub_date": "2026-12-15T07:36:40.000Z",
    "is_read": false
   },
   {
-   "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
-   "link": "https://www.qbitai.com/2026/12/517059.html",
+   "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+   "link": "https://www.qbitai.com/2026/12/517305.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "新车国内直接挂“尊界”标",
-   "pub_date": "2026-12-14T06:10:51.000Z",
+   "summary": "给出AI走出手机的新方向",
+   "pub_date": "2026-12-15T05:58:57.000Z",
    "is_read": false
   },
   {
-   "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-   "link": "https://www.qbitai.com/2026/12/517036.html",
+   "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+   "link": "https://www.qbitai.com/2026/12/517293.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "让Agent主动适应人的习惯",
-   "pub_date": "2026-12-14T04:51:49.000Z",
+   "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+   "pub_date": "2026-12-15T04:17:01.000Z",
    "is_read": false
   },
   {
-   "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
-   "link": "https://www.qbitai.com/2026/12/517024.html",
+   "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+   "link": "https://www.qbitai.com/2026/12/517263.html",
    "source": "量子位",
    "category": "ai",
-   "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
-   "pub_date": "2026-12-14T04:36:32.000Z",
+   "summary": "AI动作戏迈入专业影视级",
+   "pub_date": "2026-12-15T01:58:15.000Z",
+   "is_read": false
+  },
+  {
+   "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
+   "link": "https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "summary": "12月16日，第二十八届哈尔滨冰雪大世界正式开园。在满园的冰雕雪景中，海尔大暖通打造的“温暖方舟”同步亮相。这是海尔大暖通连续第4年为冰雪大世界提供采暖保障，也是其家商全场景AI方案在极寒环境下的一次集中展示。 海尔大暖通整合五大板块，形成“C端持续突破与B端开辟新增量”双轮驱动。C端依托整合提效持续突破，家用空调份额持续增长；B端商用磁悬浮全球8连冠，开辟数据中心新赛道并加速全球落地。C端稳底盘，B端拓增量，海尔大暖通正全面重塑海尔智家的增长逻辑。此次“温暖方舟”不仅带来了无惧极寒的AI采暖方案，更把覆盖家用、商用的全场景空气与用水方案搬进园区，让游客在冰天雪地里直观体验从居家到商业空间的“冷暖风水智”能力。 无惧极寒，AI采暖方案打造“恒温方舟” 从室外逼近零下三十度的冰雪园区推门走进“温暖方舟”，不少游客的第一反应是眼镜片瞬间起雾，紧接着摘下帽子、围巾。有人蹲下身摸了摸地面，暖意从脚",
+   "pub_date": "2026-12-16T07:00:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次",
+   "link": "https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "summary": "从劳动者精准求职到企业高效用工，AI正加速渗透就业服务全链条。继外滩大会提出用AI助力3000万人次找到好工作之后，支付宝持续推进就业服务的AI化升级。12月16日，支付宝就业服务披露最新进展：已服务1.8亿用户，平台订阅用户超过1亿；AI智能体“晓叶”促就业人次增长至近1500万，蓝领岗位供给同比增长44%，同时帮助企业客户的人工招聘成本最高降低90%。 随着灵活就业规模扩大、企业用工需求日趋复杂，传统就业服务模式也面临新的挑战。艾瑞咨询《智能用工时代的AI破局之道》报告指出，就业服务AI化正由单点工具应用走向全流程协同，具备AI能力整合、业务流程贯通和规模化交付能力的平台，将成为就业服务数智化发展的重要支撑。 围绕就业服务的数智化转型需求，今年9月，支付宝上线“晓叶”AI开放平台，开放AI投递、AI跟进、AI面试、AI核验、AI用工、AI培训六大能力，以及38项数字化原子能力。企业和机",
+   "pub_date": "2026-12-16T06:57:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建",
+   "link": "https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "summary": "《全民AI深挖计划188集》 承接本系列第18篇《有生于无：有限智能的显化-背景元认知与文明-碳硅共生》 我们看待事物，往往只盯住直观显现的现象，却容易忽略支撑现象发生的大量隐性背景条件。第18篇提出的“有生于无”，正是对这一认知局限的反思：我们所见的显化结果，依托于未必能被仪器完整捕捉的背景网络。哲学思辨不能替代实证检验，本文以苏黎世联邦理工Hans Jakob Wörner课题组（第一作者Angana Mondal）发表于《Nature》的液相阿秒干涉研究为锚点，将抽象思考落地，审视这项前沿测量工作，以及由此衍生的“碳硅协同”构想。 论文出处：Mondal A. et al., Attosecond interferometry of electron recollision in solutions, Nature, 2026-12-09，DOI：10.1038/s41586-026",
+   "pub_date": "2026-12-16T06:03:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
+   "link": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "summary": "要闻提示 1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户 3.充电宝登机新规征求意见：明年仅有3C认证或不能登机 4.红果短剧试推“付费免广告”：优惠价1.9元1天 5.DeepSeek近15天内5次故障，网友：能不能支棱起来 6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理 7.存储涨价波及手持云台！影石Luna系列正式涨价，最高上涨200元 8.曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款 今日头条 深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 12月15日消息，据媒体报道，深圳某知名网赚游戏业务公司向全体员工发布内部公开信，宣布国内业务全面转型 AI，原有产品、研发体系及团队组织方式都将迎来重大调整。 根据",
+   "pub_date": "2026-12-16T05:57:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+   "link": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "summary": "大厂抢订的数百万张合规卡，暂停出货 据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。 另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。 不过，业内人士了解到，早在一个月前，这两款卡就已传出非正式停货的消息。 国产AI芯片先进产能缺口或达160万颗，两头部公司占据过半产能 随着越来越多的国产AI芯片公司转向国产先进制程，如何争取到足够的产能，已成为不少芯片公司面临的一大难题。 目前，国内先进制程产能仍存在巨大缺口。据供应链行业人士透露， 某头部晶圆厂N+2（等效7nm）产线是国内目前唯一能够规模化量产AI芯片的先进制程产线， 全年预计产出约260万颗芯片。然而，国产AI芯片总需求约为420万颗，供需之间仍有约16",
+   "pub_date": "2026-12-16T03:58:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "瞄准韩国市场，晶泰科技与韩国头部制药企业JW达成五年战略合作",
+   "link": "https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html",
+   "source": "雷峰网",
+   "category": "ai",
+   "summary": "雷峰网12月16日消息，晶泰科技宣布与韩国知名制药集团控股平台JW Holdings达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。 根据合作协议，JW Holdings将作为晶泰科技在韩国的本地化商业合作伙伴，依托其在韩国市场的产业资源与客户网络，推动晶泰科技自主合成实验室系统及相关AI制药服务的市场拓展与商业化应用。 JW Holdings是韩国JW集团的控股公司。JW集团创立于1945年，是韩国历史悠久的制药企业集团之一，长期深耕医药研发与生产，在药物研发、制剂开发及产业化方面积累了丰富经验。 经过数十年的发展，JW已建立涵盖药物研发、原料药与制剂生产、生命科学及医疗器械等领域的业务体系，旗下拥有JW Pharmaceutical、JW Life Science、JW Shinyak及JW Me",
+   "pub_date": "2026-12-16T03:36:00.000Z",
    "is_read": false
   },
   {
@@ -100,15 +154,6 @@
    "category": "ai",
    "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用 用AI整理数 GB的音视频或大体积资料时，传统云端工具要求先上传再排队处理，既受网络带宽限制，也容易引发本地资料外传的顾虑。为从源头解决这一痛点，页问（Tabbit）团队在2.0版本中打造了“本地任务模式”，选用基于Apache-2.0开源协议的Codex CLI作为底层执行引擎。在FrontierHarness v1.1跨模型评测中，Codex CLI在任",
    "pub_date": "2026-12-15T12:56:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1",
-   "link": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
-   "source": "雷峰网",
-   "category": "ai",
-   "summary": "12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。 在此前公布的两项公开基准测试中，MOSS-Live 六项全双工交互指标均优于GPT-Live。模思也在持续建设开发者生态，已有不少开发者将 MOSS-Live 接入宇树机器人、Rokid 智能眼镜等智能硬件。 随着新版本发布，模思智能同步宣布，12月14日至20日，MOSS-Live 1.1 API 面向开发者限时免费开放。 面向持续在线场景， MOSS-Live 升级全双工实时交互 传统 AI 语音交互方案大多采用 “ 语音识别（ ASR ） + 大语言模型（ LLM ） + 语音",
-   "pub_date": "2026-12-15T11:28:00.000Z",
    "is_read": false
   },
   {
@@ -229,48 +274,30 @@
    "is_read": false
   },
   {
-   "title": "HappyWan将于12月16日上线4K与4K HDR模式",
-   "link": "https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html",
-   "source": "雷峰网",
+   "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+   "link": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
    "category": "ai",
-   "summary": "12月15日，在HappyWan创作大会上，记者获悉，面向影视与品牌广告等场景，阿里视频大模型HappyWan将于12月16日上线4K与4K HDR模式，支持原生UHD和DCI 4K直出，既能适配电视/大屏的16:9，也能适配影院的更宽画幅。 在4K模式下，不只是画面分辨率与色彩表现提升，人物轮廓、服饰纹理、花瓣脉络等细小细节也更为清晰。配合4:4:4色度采样与10-bit色深，色彩与亮度渐变更平滑，可减少大面积光影过渡中的色带与断层。HDR呈现更宽的明暗与色彩范围，在强光与低照度环境下做到高光不过曝、暗部不失真，也为后期调色留出更大空间。 HappyWan为阿里巴巴ATH多模态生成实验室全新打造的视频生成模型，12月8日正式上线。 雷峰网 雷峰网",
-   "pub_date": "2026-12-15T08:23:00.000Z",
+   "summary": "AI 时代需要一朵安全云 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "pub_date": "2026-12-16T09:31:35.000Z",
    "is_read": false
   },
   {
-   "title": "阿里云发布AI视频解决方案，支持完整作品生成及全球发布",
-   "link": "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html",
-   "source": "雷峰网",
+   "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+   "link": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
    "category": "ai",
-   "summary": "12月15日，在 HappyWan 创作大会上，阿里云发布 AI 视频精品化创作+出海解决方案，覆盖创意策划、分镜预演、资产创建、视频制作、剪辑成片和全球发行六个环节。通过Qwen和HappyWan模型、千问AI云平台与阿里云全球基础设施等层面的协同，AI创作不再只是生成片段，而是完整的作品生成和全球同步发布。 阿里云智能集团公共云事业部副总裁、AI原生业务总经理张亮表示，随着视频生成模型能力提升、成本下降，AI 视频创作的重点正从“能不能生成”转向“能不能做出好作品、让作品走向更广阔的市场”。这意味着，制作团队不仅要考虑单个镜头是否出彩，更要看角色、画面风格和叙事在整部作品中的连贯性；出海也不只是翻译字幕、更换配音，还要考虑不同市场的文化背景和偏好，制作符合本地化剧情逻辑的题材，与本地观众快速产生价值观共鸣。 为此，阿里云发布AI 视频精品化创作+出海解决方案。 在制作阶段，Qwen4-",
-   "pub_date": "2026-12-15T07:52:00.000Z",
+   "summary": "依旧是视频生成 Top 1 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "pub_date": "2026-12-16T06:16:54.000Z",
    "is_read": false
   },
   {
-   "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
-   "link": "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html",
-   "source": "雷峰网",
+   "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+   "link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
    "category": "ai",
-   "summary": "AI理解物理世界，摸到是第一步。 作者丨 齐铖湧 编辑丨岑 峰 2026 年末，随着通用大模型在理解、推理和任务规划上的能力不断提升，把数字世界的智能延伸到真实物理世界，正在成为 AI 行业关注的新命题。 有具身团队放弃具身基模，转头做场景和交付；也有不少研究者转向 RUA（Robot-Use Agents）。 但行业里，依旧有坚定的学者和公司在持续投入基模训练。他们把具身系统拆成 S0、S1、S2，在大模型和底层控制之间，找到了基模的位置，并且拿到了不少成果。 背后的原因不难理解： S1 必须 onboard（本地部署） ，要快速反应、实时交互，通用大模型很难渗透进来，它因此成了具身基模最被看好的路线。而站在这个位置上的 WAM（世界动作模型），是今年最热闹的方向之一 。 AI科技评论之前盘点过这个领域不少工作：10 月登顶 RoboDojo 的 VPP2，来自清华系具身大厂星动纪元，被",
-   "pub_date": "2026-12-15T06:56:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "贾跃亭放弃造车！12年烧掉近40亿美元：交付不足20辆；豆包手机官宣下线智能体服务，官方回应补偿方案；大众汽车在印度败诉面临80亿追税",
-   "link": "https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html",
-   "source": "雷峰网",
-   "category": "ai",
-   "summary": "要闻提示 1.一年才赚1个亿，印度却要追税80亿！大众申诉被印度法院驳回 2.贾跃亭不造车了！12年烧掉近40亿美元：交付不足20辆 3.豆包手机官宣下线智能体服务，官方回应补偿方案 4.特斯拉官网FSD订阅名单现“中国”？销售：订阅尚未开启，但可买断使用 5.DeepSeek更新V4.1 Flash 模型，通过英伟达和昇腾950DT联合训练 6.理想汽车回应“王兴减持理想汽车套现超 8 亿港元”：个人行为，不涉及美团持股部分 7.沃尔沃汽车CEO内部信曝光：处境十分危急！ 8.美国又出新招！1毫秒就能定位芯片：严防英伟达GPU入华 今日头条 一年才赚1个亿，印度却要追税80亿！大众申诉被印度法院驳回 12月14日，印度孟买高等法院驳回了大众汽车针对印度税务部门12亿美元（约合人民币80亿元）追税要求提出的申诉。法院裁定，印度税务部门可按照相关程序继续推进针对大众汽车的追税行动，并给予大众",
-   "pub_date": "2026-12-15T06:07:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "2026 To B观察：AI工作平台会取代企业软件吗？",
-   "link": "https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html",
-   "source": "雷峰网",
-   "category": "ai",
-   "summary": "“AI工作平台会取代企业软件吗？” 2026年，中国To B软件领域一个值得关注的变化， 是大厂开始密集推出AI办公产品，AI工作平台加速进入企业市场。 11月，在崔牛会举办的中国企业AI大会上，「EC辩论之夜」两支持不同立场的队伍在现场展开激烈辩论，雷峰网在现场见证了这场激烈精彩的辩论赛。 先回到辩论之夜： 正方的核心判断是，AI工作平台将逐步取代企业软件作为独立产品和独立采购对象的地位，但并不意味着传统软件中的代码、数据、业务能力会消失。未来AI平台仍可能通过MCP等方式调用原有SaaS系统，传统软件继续留在后台提供专业能力，只是用户不再需要直接打开和操作它。 正方认为， 辩论中的“取代”主要指工作入口、任务组织权、用户心智和商业价值的迁移，而非软件物理形态彻底消失。 企业软件可能仍在运行，也可能继续收费，但其独立采购地位和前台交互价值会下降。 反方则认为， AI与企业软件的关系是叠加",
-   "pub_date": "2026-12-15T05:24:00.000Z",
+   "summary": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "pub_date": "2026-12-16T00:18:55.000Z",
    "is_read": false
   },
   {
@@ -280,6 +307,15 @@
    "category": "ai",
    "summary": "AI 可以越来越复杂，但使用 AI 应该越来越简单。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "pub_date": "2026-12-15T13:13:03.000Z",
+   "is_read": false
+  },
+  {
+   "title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+   "link": "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "ai",
+   "summary": "还是那辆 M7，但又不是那辆 M7。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "pub_date": "2026-12-15T11:12:01.000Z",
    "is_read": false
   },
   {
@@ -418,39 +454,21 @@
    "is_read": false
   },
   {
-   "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
-   "link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
+   "title": "The judgement bubble",
+   "link": "https://openai.com/index/the-judgement-bubble",
+   "source": "OpenAI Blog",
    "category": "ai",
-   "summary": "好游戏需要好舞台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "pub_date": "2026-12-14T09:49:48.000Z",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "pub_date": "2026-12-15T18:00:00.000Z",
    "is_read": false
   },
   {
-   "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
-   "link": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
+   "title": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI Blog",
    "category": "ai",
-   "summary": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "pub_date": "2026-12-14T09:30:36.000Z",
-   "is_read": false
-  },
-  {
-   "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
-   "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "ai",
-   "summary": "让真正的创作者给 AI 视频打分！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "pub_date": "2026-12-14T08:05:14.000Z",
-   "is_read": false
-  },
-  {
-   "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
-   "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "ai",
-   "summary": "AI 手机的先行者退场 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "pub_date": "2026-12-14T04:12:13.000Z",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "pub_date": "2026-12-15T18:00:00.000Z",
    "is_read": false
   },
   {
@@ -460,6 +478,15 @@
    "category": "ai",
    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
    "pub_date": "2026-12-15T06:00:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI Blog",
+   "category": "ai",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "pub_date": "2026-12-15T08:00:00.000Z",
    "is_read": false
   },
   {
@@ -499,11 +526,11 @@
    "is_read": false
   },
   {
-   "title": "How teams across MIXI build software with Codex",
-   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "source": "OpenAI Blog",
    "category": "ai",
-   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
    "pub_date": "2026-12-14T00:00:00.000Z",
    "is_read": false
   },
@@ -517,11 +544,11 @@
    "is_read": false
   },
   {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title": "How teams across MIXI build software with Codex",
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
    "source": "OpenAI Blog",
    "category": "ai",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "pub_date": "2026-12-14T00:00:00.000Z",
    "is_read": false
   },
@@ -607,30 +634,21 @@
    "is_read": false
   },
   {
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "source": "OpenAI Blog",
+   "title": "A more helpful creative agent in Google Flow",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI Blog",
    "category": "ai",
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "pub_date": "2026-12-08T18:00:00.000Z",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "pub_date": "2026-12-15T18:00:00.000Z",
    "is_read": false
   },
   {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "source": "OpenAI Blog",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI Blog",
    "category": "ai",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "pub_date": "2026-12-08T08:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "link": "https://openai.com/index/millennium-expands-openai-access",
-   "source": "OpenAI Blog",
-   "category": "ai",
-   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "pub_date": "2026-12-08T05:00:00.000Z",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "pub_date": "2026-12-15T17:30:00.000Z",
    "is_read": false
   },
   {
@@ -796,21 +814,66 @@
    "is_read": false
   },
   {
-   "title": "Introducing Tool Retrieval in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "source": "Google AI Blog",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "source": "TechCrunch AI",
    "category": "ai",
-   "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-   "pub_date": "2026-11-19T18:00:00.000Z",
+   "summary": "Muse app will be available only on iOS in India at launch",
+   "pub_date": "2026-12-16T03:42:00.000Z",
    "is_read": false
   },
   {
-   "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "source": "Google AI Blog",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source": "TechCrunch AI",
    "category": "ai",
-   "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-   "pub_date": "2026-11-19T17:00:00.000Z",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "pub_date": "2026-12-15T23:48:41.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "pub_date": "2026-12-15T23:35:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "pub_date": "2026-12-15T21:34:10.000Z",
+   "is_read": false
+  },
+  {
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "pub_date": "2026-12-15T20:49:47.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "pub_date": "2026-12-15T20:28:45.000Z",
+   "is_read": false
+  },
+  {
+   "title": "AI agents are running into a busywork problem",
+   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "pub_date": "2026-12-15T19:48:51.000Z",
    "is_read": false
   },
   {
@@ -818,7 +881,7 @@
    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
    "source": "TechCrunch AI",
    "category": "ai",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
    "pub_date": "2026-12-15T15:11:14.000Z",
    "is_read": false
   },
@@ -836,7 +899,7 @@
    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
    "source": "TechCrunch AI",
    "category": "ai",
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
    "pub_date": "2026-12-15T12:41:58.000Z",
    "is_read": false
   },
@@ -845,7 +908,7 @@
    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
    "source": "TechCrunch AI",
    "category": "ai",
-   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+   "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
    "pub_date": "2026-12-15T12:24:20.000Z",
    "is_read": false
   },
@@ -928,69 +991,6 @@
    "category": "ai",
    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
    "pub_date": "2026-12-13T19:33:17.000Z",
-   "is_read": false
-  },
-  {
-   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "pub_date": "2026-12-13T16:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-   "pub_date": "2026-12-13T15:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Google may have paused its work with data-labeling startup Mercor",
-   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "pub_date": "2026-12-12T20:50:56.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "pub_date": "2026-12-12T18:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-   "pub_date": "2026-12-12T17:27:55.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "pub_date": "2026-12-12T00:11:21.000Z",
-   "is_read": false
-  },
-  {
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "pub_date": "2026-12-11T20:57:05.000Z",
    "is_read": false
   },
   {
@@ -1081,6 +1081,60 @@
    "category": "ai",
    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
    "pub_date": "2026-12-10T13:10:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "datasette 1.0a49",
+   "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec",
+   "pub_date": "2026-12-16T05:30:37.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations th",
+   "pub_date": "2026-12-15T23:54:07.000Z",
+   "is_read": false
+  },
+  {
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+   "pub_date": "2026-12-15T22:58:14.000Z",
+   "is_read": false
+  },
+  {
+   "title": "datasette-agent-sandbox 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+   "pub_date": "2026-12-15T22:50:58.000Z",
+   "is_read": false
+  },
+  {
+   "title": "datasette-secrets 0.3a1",
+   "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+   "pub_date": "2026-12-15T22:27:05.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Ask HN: How do I stop getting dumber",
+   "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal ",
+   "pub_date": "2026-12-15T15:58:40.000Z",
    "is_read": false
   },
   {
@@ -1300,228 +1354,228 @@
    "is_read": false
   },
   {
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "link": "https://simonwillison.net/2026/Dec/7/llm/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
-   "pub_date": "2026-12-07T23:57:32.000Z",
-   "is_read": false
-  },
-  {
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
-   "pub_date": "2026-12-07T21:46:56.000Z",
-   "is_read": false
-  },
-  {
-   "title": "datasette-llm 0.3a0",
-   "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
-   "pub_date": "2026-12-07T07:03:41.000Z",
-   "is_read": false
-  },
-  {
-   "title": "LLM UI Smells & How to Avoid Them",
-   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m",
-   "pub_date": "2026-12-07T05:33:18.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Datasette release notes to Markdown",
-   "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to ",
-   "pub_date": "2026-12-07T02:22:36.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
-   "pub_date": "2026-12-06T21:40:29.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "link": "https://github.com/lostfnm/hotd0g",
+   "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
+   "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 88 # Comments: 11",
-   "pub_date": "2026-12-15T16:03:32.000Z",
+   "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444 Comments URL: https://news.ycombinator.com/item?id=50916885 Points: 8 # Comments: 3",
+   "pub_date": "2026-12-16T09:15:56.000Z",
    "is_read": false
   },
   {
-   "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
-   "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+   "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 10 # Comments: 2",
-   "pub_date": "2026-12-15T15:46:38.000Z",
+   "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/item?id=50916849 Points: 28 # Comments: 6",
+   "pub_date": "2026-12-16T09:09:48.000Z",
    "is_read": false
   },
   {
-   "title": "Ask HN: How do I stop getting dumber",
-   "link": "https://news.ycombinator.com/item?id=50906074",
+   "title": "I figured out how to handle cell phones in my classroom",
+   "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.yco",
-   "pub_date": "2026-12-15T15:26:14.000Z",
+   "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 332 # Comments: 237",
+   "pub_date": "2026-12-16T04:54:00.000Z",
    "is_read": false
   },
   {
-   "title": "Perplexity: The Browser in the Agent API",
-   "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+   "link": "https://sparkyniner.github.io/undertone/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 30 # Comments: 12",
-   "pub_date": "2026-12-15T15:13:59.000Z",
+   "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time sin",
+   "pub_date": "2026-12-16T04:43:43.000Z",
    "is_read": false
   },
   {
-   "title": "This Weight Does Not Spark Joy",
-   "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+   "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+   "link": "https://github.com/yazinsai/localgpt",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 22 # Comments: 1",
-   "pub_date": "2026-12-15T14:54:02.000Z",
+   "summary": "Article URL: https://github.com/yazinsai/localgpt Comments URL: https://news.ycombinator.com/item?id=50914919 Points: 12 # Comments: 1",
+   "pub_date": "2026-12-16T04:35:52.000Z",
    "is_read": false
   },
   {
-   "title": "Principles of Loop Engineering",
-   "link": "https://jonathannen.com/principles-of-loop-engineering/",
+   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+   "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 326 # Comments: 200",
-   "pub_date": "2026-12-15T11:35:41.000Z",
+   "summary": "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 99 # Comments: 31",
+   "pub_date": "2026-12-16T03:48:24.000Z",
    "is_read": false
   },
   {
-   "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-   "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/ Comments URL: https://news.ycombinator.com/item?id=50903429 Points: 67 # Comments: 7",
-   "pub_date": "2026-12-15T11:12:29.000Z",
+   "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 217 # Comments: 138",
+   "pub_date": "2026-12-16T03:26:39.000Z",
    "is_read": false
   },
   {
-   "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-   "link": "https://taggart-tech.com/edge/",
+   "title": "Way faster lossless compression with LLMs",
+   "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 184 # Comments: 92",
-   "pub_date": "2026-12-15T01:44:10.000Z",
+   "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 134 # Comments: 64",
+   "pub_date": "2026-12-16T01:42:12.000Z",
    "is_read": false
   },
   {
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-   "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+   "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 141 # Comments: 126",
-   "pub_date": "2026-12-15T00:05:28.000Z",
+   "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 68 # Comments: 67",
+   "pub_date": "2026-12-16T01:02:34.000Z",
    "is_read": false
   },
   {
-   "title": "Unauthorized access to the information system of France's Ministry of Finance",
-   "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "link": "https://openintelligence.foundation/protect-open-models/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 286 # Comments: 72",
-   "pub_date": "2026-12-14T21:12:33.000Z",
+   "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 795 # Comments: 272",
+   "pub_date": "2026-12-16T00:36:57.000Z",
    "is_read": false
   },
   {
-   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-   "link": "https://github.com/ds-kimi/keytremor",
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 428 # Comments: 138",
-   "pub_date": "2026-12-14T20:43:21.000Z",
+   "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 666 # Comments: 164",
+   "pub_date": "2026-12-16T00:26:59.000Z",
    "is_read": false
   },
   {
-   "title": "Technical Review at Oxide",
-   "link": "https://rfd.shared.oxide.computer/rfd/0801",
+   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 466 # Comments: 153",
-   "pub_date": "2026-12-14T19:25:33.000Z",
+   "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 124 # Comments: 78",
+   "pub_date": "2026-12-16T00:03:43.000Z",
    "is_read": false
   },
   {
-   "title": "I got hacked and now treat local security with more care",
-   "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "title": "Gemini Decision 2",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 389 # Comments: 174",
-   "pub_date": "2026-12-14T19:14:50.000Z",
+   "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 423 # Comments: 121",
+   "pub_date": "2026-12-15T22:07:20.000Z",
    "is_read": false
   },
   {
-   "title": "Skydive",
-   "link": "https://openai.com/index/meet-skydive/",
+   "title": "AI was cheap until we couldn't work without it",
+   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1588 # Comments: 1359",
-   "pub_date": "2026-12-14T19:02:44.000Z",
+   "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 244 # Comments: 281",
+   "pub_date": "2026-12-15T21:57:34.000Z",
    "is_read": false
   },
   {
-   "title": "Permission received from Arm to keep running this site",
-   "link": "https://arm.jonpalmisc.com/?date=20261214",
+   "title": "Statement on Blacklight Findings",
+   "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 905 # Comments: 106",
-   "pub_date": "2026-12-14T18:28:49.000Z",
+   "summary": "Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/ Comments URL: https://news.ycombinator.com/item?id=50910904 Points: 107 # Comments: 31",
+   "pub_date": "2026-12-15T21:21:36.000Z",
    "is_read": false
   },
   {
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "link": "https://twitter.com/paulg/status/2132515722815316160",
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "link": "https://www.health100.com/phr_privacy_policy",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 282 # Comments: 442",
-   "pub_date": "2026-12-14T18:25:33.000Z",
+   "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 372 # Comments: 106",
+   "pub_date": "2026-12-15T20:48:44.000Z",
    "is_read": false
   },
   {
-   "title": "No home",
-   "link": "https://ethanmarcotte.com/wrote/no-home/",
+   "title": "OpenPilot 1.0",
+   "link": "https://blog.comma.ai/openpilot1.0/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 512 # Comments: 206",
-   "pub_date": "2026-12-14T18:15:13.000Z",
+   "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 862 # Comments: 310",
+   "pub_date": "2026-12-15T19:14:36.000Z",
    "is_read": false
   },
   {
-   "title": "I cut GTA Online loading times by 70% (2021)",
-   "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 390 # Comments: 173",
-   "pub_date": "2026-12-14T18:00:33.000Z",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ Comments URL: https://news.ycombinator.com/item?id=50908817 Points: 114 # Comments: 105",
+   "pub_date": "2026-12-15T18:36:08.000Z",
    "is_read": false
   },
   {
-   "title": "Gemini Agent",
-   "link": "https://gemini.google/overview/agent/",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "link": "https://news.ycombinator.com/item?id=50908326",
    "source": "Hacker News",
    "category": "ai",
-   "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 599 # Comments: 296",
-   "pub_date": "2026-12-14T17:12:31.000Z",
+   "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case",
+   "pub_date": "2026-12-15T18:02:09.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "link": "https://github.com/rfgplk/fibmalloc",
+   "source": "Hacker News",
+   "category": "ai",
+   "summary": "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 173 # Comments: 51",
+   "pub_date": "2026-12-15T17:26:23.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Teens using educational AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
+   "link": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+   "source": "PsyPost",
+   "category": "psychology",
+   "summary": "Teenagers who use educational artificial intelligence apps tend to score lower on standardized tests of language, memory, and overall thinking skills than nonusers. General-purpose and companion chatbots showed no statistically significant connection to lower scores.",
+   "pub_date": "2026-12-16T01:00:48.000Z",
+   "is_read": false
+  },
+  {
+   "title": "The psychological cost of having no free time: People who constantly feel rushed tend to feel less human",
+   "link": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/",
+   "source": "PsyPost",
+   "category": "psychology",
+   "summary": "People who constantly feel rushed often report feeling like machines or animals rather than humans. A new psychological study reveals that chronic time poverty erodes our belief in free will, stripping away our fundamental sense of human dignity.",
+   "pub_date": "2026-12-15T23:00:24.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Could elevated blood creatine play a role in the manic symptoms of bipolar disorder?",
+   "link": "https://www.psypost.org/could-elevated-blood-creatine-play-a-role-in-the-manic-symptoms-of-bipolar-disorder/",
+   "source": "PsyPost",
+   "category": "psychology",
+   "summary": "A new study links elevated blood creatine to bipolar disorder and points to a liver and immune pathway behind manic-like behavior in mice. But outside scientists caution that the evidence remains preliminary in humans.",
+   "pub_date": "2026-12-15T21:00:11.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Female interracial college roommates split up more often than male pairs in less diverse dorms, 10-year study finds",
+   "link": "https://www.psypost.org/interracial-college-roommate-breakups-follow-different-patterns-for-men-and-women-as-campus-diversity-increases/",
+   "source": "PsyPost",
+   "category": "psychology",
+   "summary": "Tracking a decade of randomly assigned college roommates, researchers found female white-Asian pairs split at consistently high rates, while male pairs broke up more often as the share of Asian students in a dorm grew.",
+   "pub_date": "2026-12-15T19:00:08.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Makeup provides a consistent attractiveness boost regardless of skeletal shape, study finds",
+   "link": "https://www.psypost.org/facial-bone-structure-sets-an-attractiveness-baseline-but-makeup-provides-the-sa/",
+   "source": "PsyPost",
+   "category": "psychology",
+   "summary": "A person's underlying bone structure dictates their baseline facial attractiveness, but it does not change the proportional boost provided by cosmetics. A new study reveals that makeup offers a consistent aesthetic enhancement regardless of skeletal shape.",
+   "pub_date": "2026-12-15T17:00:07.000Z",
    "is_read": false
   },
   {
@@ -1657,51 +1711,6 @@
    "category": "psychology",
    "summary": "What was a ceramic two-headed snake doing beside a Roman bread oven in Spain? A new study ties the broken handle to a rare Balkan cult—and possibly clay from Roman North Africa.",
    "pub_date": "2026-12-13T23:00:53.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Touching grass may lower blood pressure and reduce anxiety in young adults, study finds",
-   "link": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/",
-   "source": "PsyPost",
-   "category": "psychology",
-   "summary": "A recent experiment reveals that resting your hand on natural grass for just five minutes can lower diastolic blood pressure and reduce feelings of anxiety, offering a simple way to combat the stress of modern indoor living.",
-   "pub_date": "2026-12-13T21:00:53.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Psychology says parents who keep the same holiday traditions alive every year may be driven by something researchers only recently uncovered",
-   "link": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
-   "source": "PsyPost",
-   "category": "psychology",
-   "summary": "A series of psychology studies shows that feeling nostalgic makes parents feel closer to their young children, motivating them to pass down annual customs and stories. Earlier research on older adults points to a parallel pattern later in life, when cherished keepsakes help steady identity and belonging at home.",
-   "pub_date": "2026-12-13T19:00:10.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Psychology reveals why parents who ran a tight ship often turn into calmer, warmer grandparents: What brain scans and aging studies show",
-   "link": "https://www.psypost.org/psychology-reveals-why-parents-who-ran-a-tight-ship-often-turn-into-calmer-warmer-grandparents-what-brain-scans-and-aging-studies-show/",
-   "source": "PsyPost",
-   "category": "psychology",
-   "summary": "Watching a once-strict parent melt into a patient, playful grandparent can feel jarring, yet brain scans, lifespan personality data, and family interviews show the change goes deeper than handing the kids back at bedtime. Distinct emotional-empathy circuits, rising emotional stability with age, and a shift toward savoring the present all help explain why.",
-   "pub_date": "2026-12-13T17:00:09.000Z",
-   "is_read": false
-  },
-  {
-   "title": "When daughters describe sexism, an unexpected emotion aligns with fathers’ support for equality, new psychology research finds",
-   "link": "https://www.psypost.org/when-daughters-describe-sexism-an-unexpected-emotion-aligns-with-fathers-support-for-equality-new-psychology-research-finds/",
-   "source": "PsyPost",
-   "category": "psychology",
-   "summary": "Having a daughter does not automatically shift men's gender attitudes, new research in Social Psychological and Personality Science suggests. Candid conversations about unfair gender treatment, rather than parental closeness alone, appear to foster fathers' support for equality.",
-   "pub_date": "2026-12-13T16:00:09.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Parents who experience bonding difficulties are better at recognizing their child’s scent",
-   "link": "https://www.psypost.org/parents-who-experience-bonding-difficulties-are-better-at-recognizing-their-childs-scent/",
-   "source": "PsyPost",
-   "category": "psychology",
-   "summary": "A new study published in Evolutionary Psychology found that parents who reported greater difficulties bonding with their children were more likely to recognize their own child’s body odour, but did not necessarily find it more or less pleasant.",
-   "pub_date": "2026-12-13T15:00:05.000Z",
    "is_read": false
   },
   {
@@ -2497,11 +2506,65 @@
    "is_read": false
   },
   {
+   "title": "How Bats See Around Corners",
+   "link": "https://nautil.us/how-bats-see-around-corners-1287647/",
+   "source": "Nautilus",
+   "category": "psychology",
+   "summary": "They can use acoustic “mirrors” The post How Bats See Around Corners appeared first on Nautilus .",
+   "pub_date": "2026-12-16T00:00:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Seasonal Eating May Have Given Our Prehistoric Ancestors an Evolutionary Edge",
+   "link": "https://nautil.us/seasonal-eating-may-have-given-our-prehistoric-ancestors-an-evolutionary-edge-1287644/",
+   "source": "Nautilus",
+   "category": "psychology",
+   "summary": "Picky eaters might not have fared as well The post Seasonal Eating May Have Given Our Prehistoric Ancestors an Evolutionary Edge appeared first on Nautilus .",
+   "pub_date": "2026-12-15T23:30:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Can This Medicinal Plant Find Salvation in Greenland?",
+   "link": "https://nautil.us/can-this-medicinal-plant-find-salvation-in-greenland-1287641/",
+   "source": "Nautilus",
+   "category": "psychology",
+   "summary": "High demand and illegal trafficking are threatening wild populations of roseroot The post Can This Medicinal Plant Find Salvation in Greenland? appeared first on Nautilus .",
+   "pub_date": "2026-12-15T22:30:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "Ultraprocessed Foods Aren’t Always Unhealthy",
+   "link": "https://nautil.us/ultraprocessed-foods-arent-always-unhealthy-1287636/",
+   "source": "Nautilus",
+   "category": "psychology",
+   "summary": "If you eat a healthy plant-based diet, at least The post Ultraprocessed Foods Aren’t Always Unhealthy appeared first on Nautilus .",
+   "pub_date": "2026-12-15T19:00:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "This Time-Lapse Video Captures 30 Years of Tycho’s Supernova Remnant in Just 30 Seconds",
+   "link": "https://nautil.us/this-time-lapse-video-captures-30-years-of-tychos-supernova-remnant-in-just-30-seconds-1287631/",
+   "source": "Nautilus",
+   "category": "psychology",
+   "summary": "Fast-forwarding through space The post This Time-Lapse Video Captures 30 Years of Tycho’s Supernova Remnant in Just 30 Seconds appeared first on Nautilus .",
+   "pub_date": "2026-12-15T18:00:00.000Z",
+   "is_read": false
+  },
+  {
+   "title": "A Neuroscientist Explains Ketamine’s Curious Biochemistry",
+   "link": "https://nautil.us/a-neuroscientist-explains-ketamines-curious-biochemistry-1287625/",
+   "source": "Nautilus",
+   "category": "psychology",
+   "summary": "Ketamine is a “dirty drug” that works on multiple targets in the brain The post A Neuroscientist Explains Ketamine’s Curious Biochemistry appeared first on Nautilus .",
+   "pub_date": "2026-12-15T16:30:00.000Z",
+   "is_read": false
+  },
+  {
    "title": "Here’s How Space Agencies Decide Where to Land on the Moon",
    "link": "https://nautil.us/heres-how-space-agencies-decide-where-to-land-on-the-moon-1287617/",
    "source": "Nautilus",
    "category": "psychology",
-   "summary": "The Moon is covered in ridges, craters and rocks that can make landing a spacecraft difficult The post Here’s How Space Agencies Decide Where to Land on the Moon appeared first on Nautilus .",
+   "summary": "The Moon is covered in ridges, craters, and rocks that can make landing a spacecraft difficult The post Here’s How Space Agencies Decide Where to Land on the Moon appeared first on Nautilus .",
    "pub_date": "2026-12-15T15:30:00.000Z",
    "is_read": false
   },
@@ -2530,60 +2593,6 @@
    "category": "psychology",
    "summary": "It’s a more convoluted path than we thought The post New Short-Armed Dinosaur is Rewriting What We Know About the Evolution of Birds appeared first on Nautilus .",
    "pub_date": "2026-12-14T21:30:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Reasons for Optimism from an AI Doomer",
-   "link": "https://nautil.us/reasons-for-optimism-from-an-ai-doomer-1287598/",
-   "source": "Nautilus",
-   "category": "psychology",
-   "summary": "Doom Debates’ host says we’re in a narrow window where we can still avert apocalypse The post Reasons for Optimism from an AI Doomer appeared first on Nautilus .",
-   "pub_date": "2026-12-14T20:30:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Scientists Use Movie Magic to Create Mesmerizing Videos of the Beating Heart",
-   "link": "https://nautil.us/scientists-use-movie-magic-to-create-mesmerizing-videos-of-the-beating-heart-1287594/",
-   "source": "Nautilus",
-   "category": "psychology",
-   "summary": "The visualizations are part of the the largest investigation into how hearts beat to date The post Scientists Use Movie Magic to Create Mesmerizing Videos of the Beating Heart appeared first on Nautilus .",
-   "pub_date": "2026-12-14T19:30:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "More Than 2 Million Camera-Trap Images Reveal Just How Rare This Bush Dog Is",
-   "link": "https://nautil.us/more-than-2-million-camera-trap-images-reveal-just-how-rare-this-bush-dog-is-1287587/",
-   "source": "Nautilus",
-   "category": "psychology",
-   "summary": "Blink and you’ll miss it The post More Than 2 Million Camera-Trap Images Reveal Just How Rare This Bush Dog Is appeared first on Nautilus .",
-   "pub_date": "2026-12-14T13:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance",
-   "link": "https://nautil.us/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-1287575/",
-   "source": "Nautilus",
-   "category": "psychology",
-   "summary": "Which begs the question: Should cardiovascular screening begin earlier in adulthood? The post Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance appeared first on Nautilus .",
-   "pub_date": "2026-12-13T13:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "Inside the New Normal of AI Cyberattacks",
-   "link": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/",
-   "source": "Nautilus",
-   "category": "psychology",
-   "summary": "They certainly seem like an everyday occurrence now The post Inside the New Normal of AI Cyberattacks appeared first on Nautilus .",
-   "pub_date": "2026-12-12T15:00:00.000Z",
-   "is_read": false
-  },
-  {
-   "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
-   "link": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
-   "source": "Nautilus",
-   "category": "psychology",
-   "summary": "Or does evolution provide other clues? The post The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame? appeared first on Nautilus .",
-   "pub_date": "2026-12-12T13:00:00.000Z",
    "is_read": false
   }
  ]
