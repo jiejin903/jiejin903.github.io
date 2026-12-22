@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html data-page-node-id="2sAyWeFa7gdXduGU1dZdjK" lang="zh-CN">
+<head data-page-node-id="ILj3at6v4ga5GQtejPmgw5">
+
+<meta data-page-node-id="ekItgCMo2w8J8GVOgrlyhT" charset="UTF-8">
+<meta data-page-node-id="ZaCArL9S3aViN60YQh3hr2" content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<meta data-page-node-id="kqY6nQhb25l0c5jJRZXhu2" content="telephone=no,email=no,address=no" name="format-detection">
+<meta data-page-node-id="OtQmUIsFbCE5cJjYEJOL9x" content="yes" name="apple-mobile-web-app-capable">
+<title data-page-node-id="pUAG3M8JhVkfI3SGR9sBYP" data-pnid-children="NVn9W4yMNrGdskKx7USMWD">服饰冬焕新 · 小店跨店满减实际出资金额测算器</title>
+<style data-page-node-id="9hrIGZ44RoL3ostD5XF2iI" data-pnid-children="2L0dYVmJ7J0RKcI8CluLAq">
+  :root{
+    --red:#B3141E; --red-deep:#7A0C12; --red-mid:#9A1219; --red-soft:#FCEFEA;
+    --gold:#D9A84E; --gold-deep:#A87A26; --gold-light:#F5DFA8; --gold-soft:#FBF1DC;
+    --cream:#FFF8EF; --card:#FFFFFF; --line:#F0DCCB;
+    --text:#3A1F1A; --muted:#8C6B60;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  body{
+    background:var(--cream);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  button,input,select,textarea{touch-action:manipulation;}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px 48px;}
+
+  /* ---------- 头部 ---------- */
+  header{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(circle at 12% 120%,rgba(245,223,168,.16) 0 70px,transparent 71px),
+      radial-gradient(circle at 88% -30%,rgba(245,223,168,.14) 0 110px,transparent 111px),
+      linear-gradient(118deg,var(--red-deep) 0%,var(--red) 100%);
+    border-top:4px solid var(--gold);
+    padding:28px 0 26px;margin-bottom:20px;
+  }
+  header::before{
+    content:"";position:absolute;inset:0;opacity:.09;pointer-events:none;
+    background-image:
+      radial-gradient(circle at 0 0,transparent 13px,var(--gold-light) 14px,transparent 15px),
+      radial-gradient(circle at 28px 28px,transparent 13px,var(--gold-light) 14px,transparent 15px);
+    background-size:56px 56px;
+  }
+  .hd{max-width:960px;margin:0 auto;padding:0 22px;position:relative;z-index:1;
+      display:flex;align-items:center;justify-content:space-between;gap:20px;}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:2px;color:var(--red-deep);
+           background:var(--gold-light);font-weight:700;padding:2px 10px;border-radius:2px;margin-bottom:10px;}
+  h1{font-size:26px;line-height:1.35;margin:0 0 6px;font-weight:700;letter-spacing:.5px;}
+  h1 small{display:block;font-size:14px;font-weight:500;color:var(--gold-light);letter-spacing:1px;margin-bottom:2px;}
+  .act-scope{
+    display:inline-block;margin:2px 0 8px;padding:4px 11px;border:1px solid rgba(245,223,168,.55);
+    border-radius:4px;background:rgba(122,12,18,.3);font-size:13px;line-height:1.6;color:#FFF3DE;
+  }
+  .act-scope b{color:var(--gold-light);font-weight:700;}
+  .sub{font-size:13.5px;color:#F6D9D2;margin:0;}
+  .fu{
+    flex:none;width:74px;height:74px;transform:rotate(45deg);
+    border:2px solid var(--gold-light);background:rgba(122,12,18,.35);
+    display:flex;align-items:center;justify-content:center;margin-right:10px;
+  }
+  .fu span{transform:rotate(-45deg);font-size:34px;font-weight:700;color:var(--gold-light);
+           font-family:"STKaiti","KaiTi","Kaiti SC",serif;}
+
+  /* ---------- 通用 ---------- */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:18px;}
+  .sec-title{display:flex;align-items:center;gap:9px;font-size:16px;font-weight:700;color:var(--red-deep);margin:0 0 14px;}
+  .sec-title::before{content:"";width:4px;height:16px;background:var(--red);border-radius:2px;}
+  .sec-title em{font-style:normal;font-size:12px;font-weight:500;color:var(--muted);margin-left:auto;}
+
+  /* ---------- 怎么用 ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .step{background:var(--red-soft);border-radius:8px;padding:12px 14px;display:flex;gap:11px;align-items:flex-start;}
+  .step b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;
+          font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+  .step div{font-size:13px;line-height:1.55;}
+  .step strong{display:block;color:var(--red-deep);font-size:14px;margin-bottom:1px;}
+  .step span{color:var(--muted);font-size:12px;}
+
+  /* ---------- 测算区 ---------- */
+  .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;padding:0;overflow:hidden;}
+  .calc-in{padding:20px 22px;}
+  .field{margin-bottom:18px;}
+  .field:last-child{margin-bottom:0;}
+  label.l{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:700;color:var(--text);margin-bottom:7px;}
+  label.l i{font-style:normal;width:18px;height:18px;border-radius:50%;background:var(--gold-soft);color:var(--gold-deep);
+            font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700;}
+  .input-row{display:flex;align-items:center;gap:8px;}
+  .unit{font-size:13px;color:var(--muted);flex:none;}
+  input[type=number]{
+    width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:6px;
+    background:#FFFCF8;color:var(--text);font-size:17px;font-weight:700;
+    font-variant-numeric:tabular-nums;font-family:inherit;outline:none;
+  }
+  input[type=number]:focus{border-color:var(--red);background:#fff;box-shadow:0 0 0 3px rgba(179,20,30,.08);}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:14px;
+    padding:2px 11px;font-size:12px;cursor:pointer;font-family:inherit;line-height:1.6;
+  }
+  .chip:hover{border-color:var(--gold);color:var(--text);}
+  .chip.on{border-color:var(--red);background:var(--red);color:#fff;}
+  .hint{font-size:12px;color:var(--muted);margin:7px 0 0;line-height:1.6;}
+  .hint b{color:var(--red-mid);}
+  .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+  .tier{
+    border:1px solid var(--line);background:#fff;border-radius:6px;padding:8px 6px;text-align:center;
+    cursor:pointer;font-family:inherit;color:var(--text);
+  }
+  .tier b{display:block;font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+  .tier span{display:block;font-size:11px;color:var(--muted);}
+  .tier:hover{border-color:var(--gold);}
+  .tier.on{border-color:var(--red);background:var(--red-soft);}
+  .tier.on b{color:var(--red);}
+  details.real{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;}
+  details.real summary{font-size:12.5px;color:var(--red-mid);cursor:pointer;font-weight:600;outline:none;}
+  .real-row{display:flex;gap:8px;margin-top:9px;}
+  .btn{
+    border:1px solid var(--red);background:var(--red);color:#fff;border-radius:6px;
+    padding:0 16px;height:40px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap;
+  }
+  .btn:hover{background:var(--red-deep);}
+  .btn.ghost{background:#fff;color:var(--red-mid);border-color:var(--line);}
+  .btn.ghost:hover{border-color:var(--gold);}
+
+  .calc-out{
+    background:linear-gradient(150deg,var(--red-deep) 0%,var(--red) 100%);
+    color:#fff;padding:22px 24px;display:flex;flex-direction:column;position:relative;
+  }
+  .calc-out::after{
+    content:"";position:absolute;right:16px;top:16px;width:46px;height:46px;border:1px solid rgba(245,223,168,.35);
+    transform:rotate(45deg);
+  }
+  .out-label{font-size:12.5px;color:var(--gold-light);letter-spacing:1px;}
+  .out-big{font-size:46px;font-weight:700;line-height:1.15;margin:4px 0 2px;font-variant-numeric:tabular-nums;letter-spacing:-.5px;}
+  .out-rate{font-size:14px;color:#F6D9D2;}
+  .out-rate b{color:#fff;font-size:20px;margin:0 2px;}
+  .out-chain{
+    margin-top:14px;padding:11px 13px;background:rgba(0,0,0,.16);border-radius:6px;
+    font-size:12.5px;line-height:1.85;color:#F6D9D2;
+  }
+  .out-chain b{color:#fff;}
+  .out-vs{
+    margin-top:12px;padding:11px 13px;border:1px dashed rgba(245,223,168,.55);border-radius:6px;
+    font-size:12.5px;line-height:1.7;color:#F6D9D2;
+  }
+  .out-vs s{color:#E9B9B0;}
+  .out-vs b{color:var(--gold-light);}
+  .out-path{
+    margin-top:12px;padding:10px 13px;background:var(--gold-light);color:var(--red-deep);
+    border-radius:6px;font-size:12.5px;line-height:1.6;font-weight:600;
+  }
+  .out-path b{display:block;font-size:11.5px;color:var(--gold-deep);letter-spacing:1px;}
+  .out-foot{margin-top:auto;padding-top:12px;font-size:11.5px;color:#E7B8AF;line-height:1.6;}
+
+  /* ---------- 报名收获 · 3 个好处 ---------- */
+  .benefits{margin-top:-4px;}
+  .benefit{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line);}
+  .benefit:last-child{border-bottom:0;}
+  .benefit .num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;
+                font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px;font-weight:700;}
+  .benefit div{font-size:13px;line-height:1.7;}
+  .benefit strong{display:block;color:var(--red-deep);font-size:14.5px;margin-bottom:1px;}
+  .benefit span{color:var(--muted);}
+  .benefit em{font-style:normal;color:var(--red-mid);font-weight:700;}
+  .benefit-notes{margin-top:10px;border-top:1px solid var(--line);padding-top:10px;}
+  .benefit-notes ul{margin:8px 0 0;padding-left:19px;font-size:12.5px;line-height:1.8;color:var(--muted);}
+  .benefit-notes li b{color:var(--text);}
+  .benefit-foot{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.6;}
+
+  /* ---------- 节奏 ---------- */
+  .tl{display:flex;gap:6px;}
+  .stage{flex:var(--d) 1 0;min-width:0;border-radius:8px;border:1px solid var(--line);background:#FFFCF8;overflow:hidden;position:relative;}
+  .stage-bar{background:var(--gold-soft);color:var(--gold-deep);padding:8px 10px 7px;}
+  .stage-bar b{display:block;font-size:14px;color:var(--red-deep);}
+  .stage-bar span{font-size:11.5px;font-variant-numeric:tabular-nums;}
+  .stage-body{padding:9px 10px 10px;font-size:12px;line-height:1.6;color:var(--text);}
+  .stage-body .nodes{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px;}
+  .node{font-size:11px;padding:0 6px;border-radius:3px;background:var(--red-soft);color:var(--red-mid);white-space:nowrap;}
+  .node.hl{background:var(--red);color:#fff;}
+  .stage.hot .stage-bar{background:var(--red);color:#F6D9D2;}
+  .stage.hot .stage-bar b{color:#fff;}
+  .stage.cur{border-color:var(--red);box-shadow:0 0 0 2px rgba(179,20,30,.12);}
+  .now{display:none;position:absolute;right:7px;top:8px;font-size:10.5px;font-weight:700;
+       background:var(--gold-light);color:var(--red-deep);border-radius:2px;padding:0 6px;}
+  .stage.cur .now{display:block;}
+  .tl-lead{font-size:13px;color:var(--muted);margin:-4px 0 14px;line-height:1.7;}
+  .tl-lead b{color:var(--red-deep);}
+  .tl-foot{font-size:12px;color:var(--muted);margin-top:10px;}
+  .tl-foot b{color:var(--red-mid);}
+
+  /* ---------- 口径 ---------- */
+  details.notes{font-size:12.5px;color:var(--muted);}
+  details.notes summary{cursor:pointer;color:var(--red-mid);font-weight:700;font-size:13.5px;outline:none;}
+  details.notes ol{margin:10px 0 0;padding-left:19px;line-height:1.85;}
+  details.notes b{color:var(--text);}
+  .actions{display:flex;gap:10px;justify-content:center;margin:4px 0 14px;}
+  footer{text-align:center;font-size:11.5px;color:var(--muted);}
+
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:rgba(58,31,26,.92);color:#fff;
+    font-size:13px;padding:9px 16px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9;
+  }
+  .toast.show{opacity:1;}
+
+  @media (max-width:820px){
+    .steps{grid-template-columns:1fr;}
+    .calc{grid-template-columns:1fr;}
+    .tl{flex-direction:column;}
+    .stage{flex:none;}
+    .tiers{grid-template-columns:repeat(2,1fr);}
+    .fu{display:none;}
+    .act-scope{font-size:12.5px;line-height:1.6;}
+    .out-big{font-size:40px;}
+  }
+  /* ---------- 微信 / 手机窄屏（≤420px） ---------- */
+  @media (max-width:420px){
+    body{font-size:14px;line-height:1.6;}
+    .wrap{padding:0 14px 32px;}
+    header{padding:20px 0 18px;margin-bottom:14px;border-top-width:3px;}
+    .hd{padding:0 14px;}
+    h1{font-size:21px;line-height:1.35;}
+    h1 small{font-size:12.5px;letter-spacing:.5px;}
+    .eyebrow{font-size:11px;margin-bottom:8px;}
+    .act-scope{font-size:12px;padding:5px 9px;margin:2px 0 7px;}
+    .sub{font-size:12px;}
+    .card{padding:15px 14px;margin-bottom:14px;border-radius:8px;}
+    .sec-title{font-size:15px;gap:7px;margin-bottom:11px;}
+    .sec-title em{font-size:11px;}
+    .step{padding:10px 12px;gap:9px;}
+    .step div{font-size:12.5px;}
+    .step strong{font-size:13.5px;}
+    .calc-in{padding:16px 14px;}
+    .calc-out{padding:18px 16px;}
+    label.l{font-size:13px;}
+    input[type=number]{height:42px;font-size:16px;}
+    .chips{gap:5px;}
+    .chip{padding:3px 10px;font-size:11.5px;}
+    .tiers{gap:7px;}
+    .tier{padding:9px 4px;}
+    .tier b{font-size:12.5px;}
+    .tier span{font-size:10.5px;}
+    .out-big{font-size:36px;}
+    .out-label{font-size:12px;}
+    .out-rate{font-size:13px;}
+    .out-rate b{font-size:18px;}
+    .out-chain,.out-vs,.out-path{font-size:12px;padding:10px 11px;}
+    .benefit{gap:9px;padding:10px 0;}
+    .benefit div{font-size:12.5px;line-height:1.65;}
+    .benefit strong{font-size:14px;}
+    .tl-lead{font-size:12.5px;}
+    .stage-bar{padding:7px 10px;}
+    .stage-bar b{font-size:13.5px;}
+    .stage-body{font-size:12px;}
+    .tl-foot,.benefit-foot,footer{font-size:11.5px;}
+    .actions{gap:8px;}
+    .btn{height:42px;padding:0 13px;font-size:12.5px;}
+    .toast{font-size:12.5px;bottom:20px;max-width:88vw;text-align:center;}
+  }
+  @media print{
+    body{background:#fff;}
+    .actions,.chips,details.real,.toast{display:none !important;}
+    .card,.calc-out{break-inside:avoid;}
+    details.notes ol{display:block;}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body data-page-node-id="b93u8FvlvBxGpznTyOBUQp">
+
+<header data-page-node-id="u61dXeHH7hdNM1Mb72RE4e">
+  <div data-page-node-id="1Hk8wTaPgb8tAYpDeWQ6CF" class="hd">
+    <div data-page-node-id="11JIHl4VFTJIQZLEggsdBn">
+      <div data-page-node-id="wKCB57QdoBOyrOvEEj43W2" class="eyebrow"><!--pnid:oe4rs2S5TTXzbVXPyAv6Ky-->服饰冬焕新 · 商家经营工具</div>
+      <h1 data-page-node-id="cvuy3A5tPLyGCNPobBqcxK"><small data-page-node-id="ziDlSrmNDNPiEQVtJdjNuW"><!--pnid:GGbWVakA5KjfoGEJc8Sr6v-->服饰客户参加小店跨店满减</small><!--pnid:VAvO2QFkItqaBNfgP0gfM6-->实际出资金额测算器</h1>
+      <p data-page-node-id="wTyU0cmf5dfcfLzxwokI6z" class="act-scope"><b data-page-node-id="plai2nZjBQSA8BTrkorAV3"><!--pnid:7WEknt53tb9nDJYGoyJ66z-->服饰冬焕新</b><!--pnid:KIrUV4SrCM2UZIMgthdkuv--> = 小店双12 + 1月年货节，两波平台大促连着做；本工具算的是其中<b data-page-node-id="8riB7AfbeIvBL6RtVQkwFk"><!--pnid:BSwx4El4JXOqKd5ei5e7lT-->双12 通用满减券</b><!--pnid:AqwclbTFy4Qyojv5X3yjFH-->的报名出资</p>
+      <p data-page-node-id="OD3mcN75TUNxMGaAkcFJTz" class="sub"><!--pnid:qtuLEZ5b6PgjcbbjXJjbu4-->适用非好店商家（平台与商家 1:1 出资）· 三步算清报名要花多少钱</p>
+    </div>
+    <div data-page-node-id="eAdWyJK6Z46mqJk3OULgQn" class="fu"><span data-page-node-id="3f6BzZlNih9NwCo8pGxJ4l"><!--pnid:I4hjJnzvM7Rj3lg7tuboEQ-->福</span></div>
+  </div>
+</header>
+
+<div data-page-node-id="WDLuTjTtrkJZKmSPdEeT0f" class="wrap">
+
+  <!--pnid:o2kBUZHXJo7khdsXSGcB2D--><!-- 怎么用 -->
+  <div data-page-node-id="PAIRLsXcnUJSRmRqoDOqWK" class="card">
+    <div data-page-node-id="Y7r92e6LM67DlSqingafPb" class="sec-title"><!--pnid:I8iMHAf6Rj6MyxeUdY0IRj-->怎么用<em data-page-node-id="ClGwFhx8kQ8fCBxIQt6Szi"><!--pnid:eyoJraoWUrclNVhH3TwYGU-->填 3 个数，右侧自动出结果</em></div>
+    <div data-page-node-id="vMQEZe6Qf3iRwed6igAmZC" class="steps">
+      <div data-page-node-id="M2hEyNg2dzmAfMAx63sQjI" class="step"><b data-page-node-id="U97aZlkYDFp9UWNdFcWNq9"><!--pnid:5pXXc2DDwdWUBBpZtF5reP-->1</b><div data-page-node-id="scvTVmQSmPnDp4P1uBIFZP"><strong data-page-node-id="hsQbMnmw2TeC7h6BW3GurO"><!--pnid:ElWJ8A5YHzH9Xw6UycUY47-->填活动期 GMV</strong><span data-page-node-id="ByI9WzDUbIM6rlTmCW5pEN"><!--pnid:AKvn7WSrHkNdUy1e5WariF-->预计活动期间全店成交额</span></div></div>
+      <div data-page-node-id="T4mo0dEh31C7aXML4FAnID" class="step"><b data-page-node-id="AKcW59lIjKGfhOKEp6t7HC"><!--pnid:xC6Ka1RkXphhYTnI7dj0iN-->2</b><div data-page-node-id="sOsUFn8XNYV7I4QvV1KuRc"><strong data-page-node-id="HTN0eo9MAjsKuP297wXJK0"><!--pnid:8DUHhI2zZujU60mnPH91Hi-->填满减达成占比</strong><span data-page-node-id="c1wm2OGLsHKlGpl2jKD0Yh"><!--pnid:sM6cxE4C6Q80eOLeZnbv2w-->凑够门槛的订单金额占比，不确定先用 5%</span></div></div>
+      <div data-page-node-id="piJoxwNpYSbG0yH3d29HHU" class="step"><b data-page-node-id="vYT0cCCTTFoBGFgRGlOwWz"><!--pnid:SF100PGR7UrJOmN3mukklU-->3</b><div data-page-node-id="zmbxQ3s9vPFMyPNIzCXNWo"><strong data-page-node-id="0cWhmon66eRqlnAEIjqDaC"><!--pnid:gu5gDQ94CegvJNjyWrRujX-->选主要券档</strong><span data-page-node-id="DSBxFkG4L0vWv8GlmrM8p0"><!--pnid:owa0SJ5429Ph2SdXrnkpxi-->店铺订单最常落在哪一档</span></div></div>
+    </div>
+  </div>
+
+  <!--pnid:yGMgCEBy3T0eORVKYD0phP--><!-- 测算 -->
+  <div data-page-node-id="CDkcfz8yTVI8fLtkManuAA" class="card calc">
+    <div data-page-node-id="a1f63gInjhZQplqwbr6GoD" class="calc-in">
+      <div data-page-node-id="JHZA8qpfZxcolHKrwlP6tw" class="field">
+        <label data-page-node-id="naHWt0ovAkTBBE8Q74indX" class="l" for="gmv"><i data-page-node-id="mItSDrRuaWWpsDrvhi4qI0"><!--pnid:nXa9iMVjnXrm1wJ1pIWjlq-->1</i><!--pnid:KBDItnUR44VYFwIPbDqJFj-->活动期全店 GMV</label>
+        <div data-page-node-id="YJsWjsu2pQ5uNrcZJ8ViR0" class="input-row"><input data-page-node-id="7ZU2hTDMHLUAoi8ZUYQaln" id="gmv" min="0" step="1000" type="number" value="100000"><span data-page-node-id="TTEOWMHJbwcPglyGjsaYtu" class="unit"><!--pnid:3IJzC6zRdjdasIZS7XCf46-->元</span></div>
+        <div data-page-node-id="0EtJd5wmRgbuhiEnmiHwJb" class="chips" id="gmvChips">
+          <button data-page-node-id="nCThJTQvtXaLzvq8zVmGjD" class="chip" data-v="100000"><!--pnid:q0ggVBqfLGLjLmrCdLVqXs-->10 万</button>
+          <button data-page-node-id="jaQ6jpAGjntqncL6WM78S7" class="chip" data-v="500000"><!--pnid:tNju1DBpkmE14mtjgfYHZL-->50 万</button>
+          <button data-page-node-id="Cl3pIJGdsqM5BAaONquNQ6" class="chip" data-v="1000000"><!--pnid:Lh8D6VWXVcm5hCLiRg9PvZ-->100 万</button>
+        </div>
+      </div>
+
+      <div data-page-node-id="omvKSSOXSud5n5XZPyf0GF" class="field">
+        <label data-page-node-id="JwxonSBHaJd3L22Ny0v9P1" class="l" for="reach"><i data-page-node-id="eVIAP9AUzRvU3gH0seJQVW"><!--pnid:drAPgfvCWi3BEJhaJsoP2x-->2</i><!--pnid:8ax6dFIITSeRoKoW3kYux9-->满减达成 GMV 占比</label>
+        <div data-page-node-id="xUOKX25Lk433EjY8RZXYiW" class="input-row"><input data-page-node-id="QCigXE8glf8eSwYCaUDwPP" id="reach" max="100" min="0" step="0.1" type="number" value="5"><span data-page-node-id="AmmM0fpTfsx4LTHHtD0vkl" class="unit"><!--pnid:RB45wDEpCRQHz8kc5XJ5SK-->%</span></div>
+        <div data-page-node-id="oRKB0nwJbM3jShy46cNl26" class="chips" id="reachChips">
+          <button data-page-node-id="mbXptIXxaeVfpaLYFVN6iz" class="chip" data-v="3"><!--pnid:MDvptIVeuMX8J7Of31bl6N-->3%</button>
+          <button data-page-node-id="ulCk2Lj7EqIt0THrw6qYc4" class="chip" data-v="5"><!--pnid:ajHLaC5f4kflqQ5k1FvxYA-->5%</button>
+          <button data-page-node-id="biWQirghkFYGJUcJaoI6hA" class="chip" data-v="10"><!--pnid:sCVVgMqQnylUSceYHGx9iK-->10%</button>
+          <button data-page-node-id="hVh3mJ3AZxbNUkQnmm12yz" class="chip" data-v="20"><!--pnid:EsQb59FbCtFNbZzduOpH6F-->20%</button>
+        </div>
+        <p data-page-node-id="b8NLwwmutwGE1v3Fv9xYuB" class="hint"><!--pnid:6SuHAPkfsu6qceWSk6uqUo-->只有<b data-page-node-id="pABCb95BfS2AtzgLSA5tFu"><!--pnid:xKE5YcAbBXUlEN4tm3R2SA-->凑够满减门槛</b><!--pnid:BclA5d3LAvSFlp3kZpqj5k-->的订单才需要商家出资。服饰客单价多在 200 元以下，需凑单才达标；<b data-page-node-id="GmUdR9QRYSUU4jpic1evnX"><!--pnid:SW2VGtXi7YYPt8BdMrWPGW-->5% 为初步预估</b><!--pnid:GRFhJliBWUAXsGJr3ustd0-->，有后台数据请用下方实测替换。</p>
+        <details data-page-node-id="wolWQb0fpV5QDndwF6WAj7" class="real">
+          <summary data-page-node-id="L2vlnFyO1c8bE8RJQ6bOMy"><!--pnid:cVzMf4vFZsTi51JPLn1Jxj-->有后台核销数据？点此用实测反算</summary>
+          <div data-page-node-id="YQRbFOe8SZ38cFlN6KsBI7" class="real-row">
+            <input data-page-node-id="tPquZ6yf0UQUSkJCN4AdYT" id="reachGmv" min="0" placeholder="达成满减的订单金额合计（元）" step="100" type="number">
+            <button data-page-node-id="m9w0qN6lO9TYzjEoT7iOzw" class="btn" id="applyReal"><!--pnid:Jfi3peWQEWTaEE85Xsxe0S-->代入</button>
+          </div>
+          <p data-page-node-id="XJXd9KHwTugOT1PtyI9SxP" class="hint" id="realNote"><!--pnid:HoMUsg8LfLQtC1lIgjMNpo-->后台导出已核销满减券订单的成交金额合计，÷ 全店 GMV = 达成占比。</p>
+        </details>
+      </div>
+
+      <div data-page-node-id="ciGai6gExzU3pPsYD2KY40" class="field">
+        <label data-page-node-id="qdBrIfF0o5ENmSscGr3sYf" class="l"><i data-page-node-id="6KDpehY6WIhTPFTzB61Tum"><!--pnid:zoBfbz4UJIQF5ZaWKhWF2X-->3</i><!--pnid:E9mBbDhhXELu1XxTzVDVE6-->主要券档</label>
+        <div data-page-node-id="KvRQ1OGmsi0hN1c19OtHVt" class="tiers" id="tiers">
+          <button data-page-node-id="e2iaS1D8Nv1ekJ3WFVAmlT" class="tier on" data-k="a"><b data-page-node-id="PbFWfLgdlsTKjogPGoKQyv"><!--pnid:3wWpZib7cN8pM8QQ1RZQiD-->200 − 25</b><span data-page-node-id="Q1o5bydYLZq9igOR7lwBJz"><!--pnid:SNzOpSPZ95wM13Wj3IJXsK-->券补贴 12.5%</span></button>
+          <button data-page-node-id="UTRLdbvNoUXIjhWilpb84e" class="tier" data-k="b"><b data-page-node-id="lz5tn36iaLiaj09K0QHOUq"><!--pnid:6y6RWxlNKwrK5QKSXa4VVa-->480 − 60</b><span data-page-node-id="et0Hkcu3PSyzbXfAD0VcDU"><!--pnid:jMsysnaPLmsDListPBVvsv-->券补贴 12.5%</span></button>
+          <button data-page-node-id="NhBcFODYaNO8XwkXMlZTtq" class="tier" data-k="c"><b data-page-node-id="ujFEme6QnKe5rlDhlFv4s7"><!--pnid:KxAsGBs41eKc6ZpVC7Kg4V-->1000 − 120</b><span data-page-node-id="emzfclXtEUp6AfrWAAryFv"><!--pnid:tJk40f9Kq91AyYF0JH3tDv-->券补贴 12%</span></button>
+          <button data-page-node-id="ruVCBRDmFn7RLwIOedUk34" class="tier" data-k="d"><b data-page-node-id="FN6DHOhmaaHYvKoT75CTVH"><!--pnid:pgBNRbgJsRQxlBLWIriM7V-->1500 − 180</b><span data-page-node-id="UCIeBq0cMAwqHVebr1pbGY"><!--pnid:dfVK4x7h85KLIA5wsO7QB1-->券补贴 12%</span></button>
+        </div>
+        <p data-page-node-id="Pf9Oj3xipAMn7v9oukoFBj" class="hint"><!--pnid:yWtsp9Q3h4KDLhcwRanMzb-->双12 通用满减券 <b data-page-node-id="lPXkbkqv7MW8rpwH9Nm10u"><!--pnid:UkkNZj97uZzMWsF5zJELF6-->12.4 – 12.30</b><!--pnid:2Dh6rLpCPIEvZr5Ug0HdXU-->，报名入口已开放。券补贴由平台与商家各出一半，商家只在达成满减的订单上出资。</p>
+      </div>
+    </div>
+
+    <div data-page-node-id="2yXfNvPdPQxF3B8mtekp4g" class="calc-out">
+      <div data-page-node-id="RuUyFAdOp00NCvIUaVpoA8" class="out-label"><!--pnid:Vy3rdVO7NODoVx75fE8joU-->报名后，商家实际出资约</div>
+      <div data-page-node-id="T5QFTYlSArFuVDn41u3d7l" class="out-big" id="outCost"><!--pnid:CplKG1O2PC9rKyVKNYJHye-->¥312.50</div>
+      <div data-page-node-id="oTuEo6TCgY1onA1zwBVAVU" class="out-rate"><!--pnid:ee9YabJ2VsyZK8sUzFX4HT-->占全店 GMV 仅 <b data-page-node-id="zzcjRH7DYi88Kyir9GP5hg" id="outRate"><!--pnid:oBab1px45oeXjU3euh4zlr-->0.31%</b></div>
+      <div data-page-node-id="6skjA6bTXn2LpqCSPDnzmG" class="out-chain" id="outChain"><!--pnid:UWIgMO9zvL9FFrpHHmPIun-->
+        全店 GMV ¥100,000 × 达成占比 5% = 达成满减 GMV <b data-page-node-id="4TTwGnRjScj5wp3Zx1cHyB"><!--pnid:UJXktHfJ1ip8UrFu1vaEXc-->¥5,000</b><br data-page-node-id="0QrvAulHpXyXcOi3AVrJ2X"><!--pnid:ZOrJVQkRzKPY5b7wvSUojb-->
+        ¥5,000 × 券补贴 12.5% × 商家承担 50% = <b data-page-node-id="6TIuGLCywE0gxJaDg3JflD"><!--pnid:8hCmxSSzhhWjcQcYuR0KhQ-->¥312.50</b>
+      </div>
+      <div data-page-node-id="amp4QgkM3dgPOv6feiqdKy" class="out-vs" id="outVs"><!--pnid:YTPUPbrFGhNMZ3wPkqJ6Yd-->
+        不是 <s data-page-node-id="mOGrrLhXwjJ1hsd0dUkbvn"><!--pnid:LCAQvEMq59i0hruljJhkSo-->6.25% × 全店 GMV = ¥6,250</s><br data-page-node-id="Ipw2YQ8Us4HoTvrNi7CGAG"><!--pnid:k4OkFyJoaDdD7XCJ1lSERg-->
+        名义 6.25% 只作用于达成满减的订单，实际只占其 <b data-page-node-id="nQPbqmJ8BpT7mZLu9qvlMR"><!--pnid:BhiyiKUIUulWX25W47fDS8-->1/20</b>
+      </div>
+      <div data-page-node-id="jaMD5UYh4caNet1rC19sLg" class="out-path"><b data-page-node-id="DN7X4bBQSoO1FSmnA74JVH"><!--pnid:LFThXrKxZwvu4JzXTNShGy-->报名路径 · 现已开放</b><!--pnid:sXRRAihts7o7WtXyLoRWJB-->微信小店后台 → 营销中心 → 平台活动 → 跨店满减补贴（双12 通用满减券 12.4 – 12.30）</div>
+      <div data-page-node-id="A9Kv6Kxbquxy8eyyndzgmC" class="out-foot"><!--pnid:3e9ibUrNRaBsaNBHJNSfMG-->测算为报名前估算，最终以平台结算账单为准。</div>
+    </div>
+  </div>
+
+  <!--pnid:MXHKYsTXm6POC5O9gVerBn--><!-- 报名收获 · 3 个好处 -->
+  <div data-page-node-id="PxkglnrBhLnPJ0QrNbxyQi" class="card">
+    <div data-page-node-id="I4dziwACDq37IBEt5fuhvf" class="sec-title"><!--pnid:rt68dw0bQCgDZ6jYmMa4vG-->报名混资满减，3 个好处</div>
+    <div data-page-node-id="WaceGLsppYoGmNfhGOuVzG" class="benefits">
+      <div data-page-node-id="zF0QhsO292sUwyjtcCVBLq" class="benefit"><b data-page-node-id="QQkLwmuGETx3BQzpWOEwhp" class="num"><!--pnid:ci4lqwuPjr3hgQk6BZhiOd-->1</b><div data-page-node-id="FSQfDgS248UwGw38HCp5fo"><strong data-page-node-id="2vxbCYTK6PA6O1EIKktVgH"><!--pnid:XSKNOUPbgn6Y17i8Er6nKD-->花得少</strong><span data-page-node-id="3WmEOl566Sptbc1gr4xny9"><!--pnid:4rI2b20yGVrukZOmy0U276-->平台与商家各出一半，只在凑够门槛的订单上出资。按您上面填的数字，实际出资约 <em data-page-node-id="jPAYfdbebZ1NFJevUXNwTJ" id="leadCost"><!--pnid:I4hwqKYQaobr572Piq9eql-->¥312.50</em><!--pnid:lJHaxobnyGYxbA9OhYO5v4-->（占全店 GMV <em data-page-node-id="ZOXh33nvqmwXGfZ7G2C3eP" id="leadRate"><!--pnid:9StDypLTFHATfvTrHpS1Fq-->0.31%</em><!--pnid:vwFCphxoilcTptdeepycb7-->），同时可获大促会场、满减专区等流量推荐。</span></div></div>
+      <div data-page-node-id="WA4Wl3HwZhpkpPU6fJpYij" class="benefit"><b data-page-node-id="adX7XPTFfNhWJfCQKNC9Vb" class="num"><!--pnid:wDi5erU5lt4EoVcB7HvHSB-->2</b><div data-page-node-id="DMGSNiZvmbb85awndTWO2Z"><strong data-page-node-id="3HQ19UDrWE2BaaRb1nLBew"><!--pnid:5lF4HDBQcAIz8s9K2Qr1EW-->多带回 GMV</strong><span data-page-node-id="QZYUM3dtkyjwrcX2AsWlDa"><!--pnid:adfdR0KuMtzK9S3k1VCMpu-->双11 <em data-page-node-id="5al3D6JGJYzMPKKoPPnT8e"><!--pnid:Nxe0nqFqVYIT77AQKhewu3-->头部服饰客户</em><!--pnid:HrLgmaN9VjNwFYFbQtC6uA-->实测，报名比未报名多涨约 <em data-page-node-id="okELaGjQqjaACEWk9OMBoQ"><!--pnid:yiuxQVP57MTILYJsftYey3-->26.4%</em><!--pnid:gZdjITpYFEZh7Jb1ePqK9z-->，相当于每 10 万广告 GMV 多带回约 <em data-page-node-id="l6oktWFDlHy50m1RuGeY5H"><!--pnid:zc32hvDHak6tG0wsXuC1Lq-->¥26,400</em><!--pnid:67bnmaDCyv5AMTNRl1IQKQ-->。</span></div></div>
+      <div data-page-node-id="8lue6FSaemLXDDEsubi9RS" class="benefit"><b data-page-node-id="ObJVT2lXc9zLXZaluNYN56" class="num"><!--pnid:ce4fsr36ePtQBhNEDCWWOj-->3</b><div data-page-node-id="Mcvc3at1a77QMlW8ZzDrED"><strong data-page-node-id="sXwOhdMhkV36og5B7WD526"><!--pnid:c61huha9L0Y2ompW0DQXAB-->有真实案例</strong><span data-page-node-id="4O0RMYoCwW6tV9LU715UQP"><!--pnid:LCVPwhOre9V3eR6nhQOxTH-->某服饰鞋靴客户，报名后日均下单 GMV 从 <em data-page-node-id="qXQ2ohHS6pHtT8auy7W6lv"><!--pnid:hzLAV5IZxChEZctpe1aDAn-->2.42 万</em><!--pnid:DwgdOabFEOkkuIbez5e3nC--> 涨到 <em data-page-node-id="DrrPh7sk3sVMV6zT7Z8R37"><!--pnid:V5zpX3VdES84ywGRGY8o0U-->4.27 万</em><!--pnid:UMDMaBctBr72GrRbIBfDLu-->，同期广告消耗也增加 <em data-page-node-id="znXDWhkfVqOqV5g34rEVcg"><!--pnid:nkwWuWxI7vn7qqpi410nYl-->24.5%</em><!--pnid:m2MrcBCcw9Toz6wC5I5Qwe--> —— 成交涨得比投入快。</span></div></div>
+    </div>
+    <details data-page-node-id="s9MMOtLtlMV0iYmnGYr91b" class="notes benefit-notes">
+      <summary data-page-node-id="0Q5DiOXohwzRD8Pn1toz1s"><!--pnid:bsCAgbbinaFlQq1NZDQqTf-->展开看双11 流量权益细节（双12 以平台当期公布为准）</summary>
+      <ul data-page-node-id="hG4CgeAE67q0UQjxsvePFv">
+        <li data-page-node-id="9FHdbhNrMbwrQ72OTGAZXC"><b data-page-node-id="YlBfvq8RHa0nVpxbd9yLkM"><!--pnid:702ON4RDn6DAcB9oZCXHrW-->会场与多场景推荐：</b><!--pnid:7BSkZ4DTzvQ8PAEt6aJn98-->活动商品获大促会场及平台多个消费场景推荐资源，按活动表现动态加码</li>
+        <li data-page-node-id="1Gn456e0AnzfCDO5g4QGEL"><b data-page-node-id="dLGcXOgBjmiih7XiaGqG1B"><!--pnid:xVYjQhMQIKTggACwwkzLr3-->用户侧曝光入口：</b><!--pnid:CAyoBRn39aApFzVTE2lkrP-->卡包弹窗发券包、首页「满减专区」、会场按类目分流、商详页满减标签</li>
+        <li data-page-node-id="EJaDiEk4kryeQUn9auep9M"><b data-page-node-id="ctTs6KaKzTreJ5jnesiw0y"><!--pnid:fn8xhNeeKLv8wcvzQEFLw5-->凑单引导：</b><!--pnid:Nwg247VfSibSxs8IXrRUaS-->商详提示「再买 X 元可享满减」，带动连带购买</li>
+        <li data-page-node-id="mBwXYWXJGplb4RWuIGviMq"><b data-page-node-id="CSmneoDEYb3Pf5Ws0X0dyg"><!--pnid:d9XZq2AhCu7djC8zmwE2aF-->更多玩法的入场券：</b><!--pnid:Et9rcDqhLNg3QqIXZaEgWa-->报名满减是直播大场激励（返电商成长卡，可用于流量投放）、主播专属券（平台全资）的前提</li>
+      </ul>
+    </details>
+    <p data-page-node-id="YpwSpv8Al7k4YFY7IhRZof" class="benefit-foot"><!--pnid:0hKesb70SgskUMz6RBpAos-->以上为双11 历史观测，非效果承诺；26.4% 为活动前日均下单 GMV 过万的头部客户口径，不代表单个店铺表现。最终以平台结算账单为准。</p>
+  </div>
+
+  <!--pnid:jujzAAhskUiW6dWI7DLROB--><!-- 节奏 -->
+  <div data-page-node-id="nrNsLysGMexUXRdwlF2rTE" class="card">
+    <div data-page-node-id="wQ1X7szPpP6vOm4Ei5Lh5b" class="sec-title"><!--pnid:EmDkLcN5nqebt61EBScutY-->服饰冬焕新 · 活动节奏<em data-page-node-id="IsZfjnUYTBFfGgynXOt1G8"><!--pnid:jzD8zt5NVh27b2QERaYUfN-->2026.11.24 – 2027.2.6</em></div>
+    <p data-page-node-id="A3zxosEpwwb4Njf3Jjpeq4" class="tl-lead"><!--pnid:c2kYpfIddeOpIZ1JcZ1EDo-->服饰冬焕新就是服饰行业的<b data-page-node-id="HjmqkxIfsPXxGHneVAexa1"><!--pnid:5UOCpU9IBUeYrCK22JTT6r-->小店双12 + 1月年货节</b><!--pnid:M3U58bAsMq0PjEvwWYjJTC-->：12月承接双12，1月承接年货节；本页测算的跨店满减券属于双12 段（12.4 – 12.30）。</p>
+    <div data-page-node-id="gTHX9H3qiboTINSj7qjIeN" class="tl" id="tl">
+      <div data-page-node-id="tTt95PAqvmdn7FHdpMNvnF" class="stage" data-e="2026-12-03" data-s="2026-11-24" style="--d:13">
+        <span data-page-node-id="F2qFmszCjTXDeeVdkZszd0" class="now"><!--pnid:5qtZS5gVcR7fpRNTz8v7s8-->进行中</span>
+        <div data-page-node-id="romQaREUnob1GD7sAF4PQy" class="stage-bar"><b data-page-node-id="dtiKzQ00gsw65zncbAdX6K"><!--pnid:pTPDSZHd1VXowwax9TTVdA-->蓄势预热</b><span data-page-node-id="gGTBUFMnCMxwySxPtRaPCs"><!--pnid:icq3VAvrAT5pXS95mcRr3Y-->11.24 – 12.3</span></div>
+        <div data-page-node-id="neYupXJysowB6uksrd4Wxy" class="stage-body"><!--pnid:LxRq1w0ihzFafeSe2Y67Ej-->报名跨店满减 · 备货凑单品
+          <div data-page-node-id="sh6U9RECT9ApWr4rmClBEu" class="nodes"><span data-page-node-id="8o98RtxanbPLUuETmXquEF" class="node hl"><!--pnid:RGjLjMOp2rJo62bMiEiWFX-->11.24–11.30 招商报名</span></div>
+        </div>
+      </div>
+      <div data-page-node-id="Tr3sZ7csKo0yw6e4X1L8u2" class="stage hot" data-e="2026-12-31" data-s="2026-12-04" style="--d:28">
+        <span data-page-node-id="ykXyAjzDGojMglLIH5aMLC" class="now"><!--pnid:XwoKHrtdP3IcSozSYQK4xf-->进行中</span>
+        <div data-page-node-id="7bmeMNdGYzcWTMnJTQSBEa" class="stage-bar"><b data-page-node-id="RDE9uxQKi9FvLBw6nXFiXR"><!--pnid:ImykeBDXKJZd17akyyn4fR-->保暖御寒 · 暖</b><span data-page-node-id="BFIGC0sshdofn7RAKPoXvB"><!--pnid:NLW3EbSNM33UHeSXfJPt0Z-->12.4 – 12.31</span></div>
+        <div data-page-node-id="4XsGmUtH0yT93YdyWs5fHd" class="stage-body"><!--pnid:04is65aom1rMr09pfrvzB1-->承接小店双12，主推羽绒服、保暖套装、雪地靴等
+          <div data-page-node-id="ICKK3MSYuJ8IhJGm8j7WLy" class="nodes"><span data-page-node-id="SvwAkKGbkaa7HTmc0ZlVcK" class="node hl"><!--pnid:iZcmA1algfrE6n9CNBpmMu-->12.4 双12 开门红</span><span data-page-node-id="Cp1qTdjTQkT43r791uemRF" class="node"><!--pnid:MVjpkxm62vgPnDq0klWV83-->12.4–12.30 通用满减券</span><span data-page-node-id="25OOlYAJRYsb2heLYJcdLw" class="node"><!--pnid:sncbu79Jui3aViDh87qLop-->12.22 冬至</span></div>
+        </div>
+      </div>
+      <div data-page-node-id="IdoQM5FdIhfUfb1CQld0sv" class="stage hot" data-e="2027-01-25" data-s="2027-01-01" style="--d:25">
+        <span data-page-node-id="UlZaFsdABlryaLo48V3o1w" class="now"><!--pnid:nmBTdp6mId31sCo5wRv4HP-->进行中</span>
+        <div data-page-node-id="MOoAsJif9r1spojWTfQFmx" class="stage-bar"><b data-page-node-id="7PRjxfzv49gC4KMs1ud9HW"><!--pnid:1K008hqFHzz571saK7gxB8-->春节纳福 · 红</b><span data-page-node-id="GQSSujvF1lMVUsLClqsw0I"><!--pnid:4CHTl5sSfZO5ELf1zFa3kz-->1.1 – 1.25</span></div>
+        <div data-page-node-id="dkboAxqRMZN3lE60HSM1tW" class="stage-body"><!--pnid:hFhxIrMkMstLGrFQBuwcP8-->承接年货节，主推本命年红品、新中式拜年服、礼赠
+          <div data-page-node-id="vbeBRlo2TibpNXinYSTxSn" class="nodes"><span data-page-node-id="HYKhnvWbDlXpeeQjZIVFXA" class="node"><!--pnid:o5bUJDqicawo8KacabDlm8-->1.10–1.20 红品礼赠爆发</span><span data-page-node-id="HPT6CVipq70klop7Wa1xN1" class="node"><!--pnid:57S0fpvMlo0W69Py6abzue-->1.15 腊八</span></div>
+        </div>
+      </div>
+      <div data-page-node-id="8JokQ4VOP5KlDPwF87JJLB" class="stage" data-e="2027-02-06" data-s="2027-01-26" style="--d:12">
+        <span data-page-node-id="QL7BYxT4CuZ9ugeLKbEGsi" class="now"><!--pnid:0LyAXRW0B20mLPPMEOqLfb-->进行中</span>
+        <div data-page-node-id="AuJV9ZdkTUNm7nmKjLwfcR" class="stage-bar"><b data-page-node-id="1ykoZ6OM1TXi8yhHS16zjt"><!--pnid:HjdouaIvG2eYanK2ytFZxF-->节前收尾</b><span data-page-node-id="8QlNweooq8U5pUXSpL5gxe"><!--pnid:GDsvegQ1Ukae5GoMAFMI0u-->1.26 – 2.6</span></div>
+        <div data-page-node-id="6hwNRloftDStHVhHesFUzi" class="stage-body"><!--pnid:MMtDfOByOqaWa7DlYaTRos-->快递停运前发货
+          <div data-page-node-id="chnuR1T1xTyY0uXcPy8QGM" class="nodes"><span data-page-node-id="JQcQt4RxmAJyeSdFd2Ymuv" class="node"><!--pnid:xTJHLThEnyA8zTREFkqZ2P-->2.5 除夕</span><span data-page-node-id="grWBbP5wmyCNnj1hlB1nNE" class="node"><!--pnid:sYiZouk8NtdQvANzqBcT7z-->2.6 春节</span></div>
+        </div>
+      </div>
+    </div>
+    <p data-page-node-id="oBhQHnil3RxXh5HIbC6Fl4" class="tl-foot" id="tlFoot"><!--pnid:LMBRfKDY62ZvkqO071TSms-->双12 通用满减券 12.4 开跑，报名入口已开放；跨店满减是双12 各项玩法的入场券，<b data-page-node-id="upv7imWaRgK1KUozt14DKI"><!--pnid:pIR3YMSVttQvPEVZuhvsBw-->建议尽早完成报名</b><!--pnid:AnyzJ5yvVcV9CsPN9BUnZi-->。</p>
+  </div>
+
+  <!--pnid:XWsR1dXfNsDUDqjplCzS9y--><!-- 口径 -->
+  <div data-page-node-id="FLzAZ4LbNmz12eXoEuMKLH" class="card">
+    <details data-page-node-id="odKkc4SiqXot7l7Ir3oex7" class="notes">
+      <summary data-page-node-id="cAMGrGPMvEj6HhCihc5IEW"><!--pnid:LuTHpjgW8FVLGZ6Td2tQPK-->计算口径说明</summary>
+      <ol data-page-node-id="BWYHwE5CeZRDT9eO8gujQS">
+        <li data-page-node-id="2btwINbpS3kwnZd4XmHZ3Z"><b data-page-node-id="IMbEt7dLTpGXt9aXJdWSyb"><!--pnid:LYdcYghiQZtfoKvm3XzWWY-->公式：</b><!--pnid:WHqRVzoBKUEiRraHv4TwqS-->商家实际出资 = 全店 GMV × 满减达成 GMV 占比 × 券补贴率 × 50%。</li>
+        <li data-page-node-id="c7TisFbPmXSleToKOXMwUe"><b data-page-node-id="ynf0YModXdBcUKLeABbQ4q"><!--pnid:dcnjVlPwmTbqV6ChxPg7Yb-->双12 通用满减券（12.4 – 12.30）：</b><!--pnid:rNqORo3jWDlNIpkhVybhPM-->共四档，200−25、480−60 券补贴率 12.5%（商家承担一半即 6.25%）；1000−120、1500−180 券补贴率 12%（商家承担 6%）。只发生在<b data-page-node-id="QEFA0zVNvAvY02KRMP56eB"><!--pnid:yWVoFUz6a8UtQQWYhj2rVO-->达成满减的订单</b><!--pnid:zOUgygJtZxTQFhmGllHDRY-->上，不是全店每单都扣。</li>
+        <li data-page-node-id="UUhvIdT7RhLSi9UHlfqpjN"><b data-page-node-id="Nw5FSvRHgEbgMvMzRHR8bJ"><!--pnid:dw0608Hz9dJZfbt466hXEy-->达成占比：</b><!--pnid:Z5hiTSpmbrYxn1M97sQ48A-->达成满减订单成交金额 ÷ 全店 GMV（按金额，不按订单数）。默认 5% 为初步预估，请以后台核销数据为准。</li>
+        <li data-page-node-id="2mdNuejsS2aMEo3UsV4gZn"><b data-page-node-id="CtYvF3PiPXFjw9QSDVtE8j"><!--pnid:T60xXdivHQQbN8pVG4qJGg-->适用范围：</b><!--pnid:WXTrJDtdCV8a2YzP3HutAk-->非好店商家（平台与商家 1:1 出资）。好店由平台全资补贴，商家出资为 0。</li>
+        <li data-page-node-id="ubRVLdXaQOxeiWu2qyli9K"><b data-page-node-id="LuNIbWTbY7cSJv8RCTyzhG"><!--pnid:vO7Gcr6QLq4Tqkndnrtpsd-->未计入：</b><!--pnid:uLMUtqKCknzavxI97Y6bry-->跨店订单分摊差异、退款（退款时平台补贴退回平台）、其他营销成本。流量权益以平台当期公布为准。本工具为报名前估算参考，最终以平台结算账单为准。</li>
+      </ol>
+    </details>
+  </div>
+
+  <div data-page-node-id="kFgzfGOERRjcVkdXEZSqvI" class="actions">
+    <button data-page-node-id="waQO4zfGzyQ5QK3JaTPOZj" class="btn" id="copyBtn"><!--pnid:ybqw2d1zUMnlOTnVBuyIQp-->复制测算结果</button>
+    <button data-page-node-id="XbTI1CoTxVqPbzmsoXzJVE" class="btn ghost" id="printBtn"><!--pnid:4kLZLCuetJc16uOH3GopeH-->打印 / 存 PDF</button>
+  </div>
+  <footer data-page-node-id="CuO2311925W0qsQ7Vsw1UX"><!--pnid:itSWQ3M0wiVENOOcxhFChd-->服饰冬焕新 · 小店跨店满减实际出资金额测算器 · 本地运行，数据不上传</footer>
+</div>
+
+<div data-page-node-id="dPeLDtVlps5sHMX7eNjI77" class="toast" id="toast"></div>
+
+<script data-page-node-id="RkqLRsAGnwYwbLuV1XcPD2" data-pnid-children="8KfpcDSfUhSL04OsmwDjeD">
+(function(){
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+  const num = id => { const v = parseFloat($(id).value); return isFinite(v) && v > 0 ? v : 0; };
+  const money = n => "¥" + n.toLocaleString("zh-CN",{minimumFractionDigits:2,maximumFractionDigits:2});
+  const money0 = n => "¥" + n.toLocaleString("zh-CN",{maximumFractionDigits:2});
+  const pct = (x,d) => (x*100).toFixed(d===undefined?2:d) + "%";
+  const pnum = x => String(+((x*100).toFixed(2))) + "%";
+  const TIERS = {
+    a:{name:"200−25",rate:25/200}, b:{name:"480−60",rate:60/480},
+    c:{name:"1000−120",rate:120/1000}, d:{name:"1500−180",rate:180/1500}
+  };
+  const SHARE = 0.5;
+  let tier = "a", text = "";
+
+  function toast(msg){
+    const t = $("toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2200);
+  }
+
+  function compute(){
+    const G = num("gmv");
+    const r = Math.min(100, num("reach")) / 100;
+    const S = TIERS[tier].rate;
+    const N = S * SHARE;               // 名义出资率（仅达成满减订单）
+    const Gm = G * r;                  // 达成满减 GMV
+    const C = Gm * N;                  // 实际出资
+    const E = r * N;                   // 实际出资率（全店口径）
+    const wrong = G * N;
+
+    $("outCost").textContent = money(C);
+    $("outRate").textContent = pct(E);
+    $("outChain").innerHTML =
+      "全店 GMV " + money0(G) + " × 达成占比 " + pnum(r) + " = 达成满减 GMV <b>" + money0(Gm) + "</b><br>" +
+      money0(Gm) + " × 券补贴 " + pnum(S) + " × 商家承担 50% = <b>" + money(C) + "</b>";
+    const inv = r > 0 ? 1 / r : 0;
+    const frac = Math.abs(inv - Math.round(inv)) < 0.05 ? "1/" + Math.round(inv) : "约 1/" + Math.round(inv);
+    $("outVs").innerHTML = r <= 0
+      ? "达成占比为 0：没有订单凑够满减门槛，商家无需出资"
+      : r >= 1
+        ? "达成占比 100%：所有订单都凑够了满减，实际出资等于名义 " + pnum(N) + " × 全店 GMV"
+        : "不是 <s>" + pnum(N) + " × 全店 GMV = " + money0(wrong) + "</s><br>名义 " + pnum(N) +
+          " 只作用于达成满减的订单，实际只有它的 <b>" + frac + "</b>";
+    $("leadCost").textContent = money(C);
+    $("leadRate").textContent = pct(E);
+
+    text = "【服饰冬焕新 · 小店跨店满减出资测算】双12 通用满减券 12.4–12.30（报名入口已开放）：活动期全店 GMV " + money0(G) +
+      "，满减达成占比 " + pnum(r) + "，主要券档 " + TIERS[tier].name + "：商家实际出资约 " + money(C) +
+      "，仅占全店 GMV " + pct(E) + "（名义 " + pnum(N) + " 只作用于达成满减的订单，不是按全店扣 " + money0(wrong) + "）。" +
+      "报名后可获大促会场及多场景推荐等流量机会（参考双11政策，以平台当期公布为准）。" +
+      "达成占比请以后台核销数据为准，最终以平台结算账单为准。";
+
+    sync();
+  }
+
+  function sync(){
+    const g = num("gmv"), r = Math.min(100, num("reach"));
+    document.querySelectorAll("#gmvChips .chip").forEach(b => b.classList.toggle("on", Math.abs(+b.dataset.v - g) < 0.001));
+    document.querySelectorAll("#reachChips .chip").forEach(b => b.classList.toggle("on", Math.abs(+b.dataset.v - r) < 0.001));
+    document.querySelectorAll("#tiers .tier").forEach(b => b.classList.toggle("on", b.dataset.k === tier));
+  }
+
+  ["gmv","reach"].forEach(id => $(id).addEventListener("input", compute));
+  document.querySelectorAll("#gmvChips .chip").forEach(b => b.addEventListener("click", () => { $("gmv").value = b.dataset.v; compute(); }));
+  document.querySelectorAll("#reachChips .chip").forEach(b => b.addEventListener("click", () => { $("reach").value = b.dataset.v; compute(); }));
+  document.querySelectorAll("#tiers .tier").forEach(b => b.addEventListener("click", () => { tier = b.dataset.k; compute(); }));
+
+  $("applyReal").addEventListener("click", () => {
+    const G = num("gmv"), a = num("reachGmv");
+    if (G <= 0 || a <= 0){ $("realNote").textContent = "请先填写全店 GMV 和达成满减的订单金额合计。"; return; }
+    const rate = Math.min(100, a / G * 100);
+    $("reach").value = +rate.toFixed(2);
+    $("realNote").textContent = "已代入：" + money0(a) + " ÷ " + money0(G) + " = " + rate.toFixed(2) + "%";
+    compute();
+  });
+
+  /* 节奏：按今天日期标出当前阶段 */
+  (function markStage(){
+    const d = new Date(), today = d.getFullYear()*10000 + (d.getMonth()+1)*100 + d.getDate();
+    const toN = s => +s.replace(/-/g,"");
+    document.querySelectorAll("#tl .stage").forEach(st => {
+      st.classList.toggle("cur", today >= toN(st.dataset.s) && today <= toN(st.dataset.e));
+    });
+    if (today >= 20261124 && today <= 20261130){
+      $("tlFoot").innerHTML = "当前处于<b>招商报名期（11.24 – 11.30）</b>：报名入口已开放，通用满减券 12.4 开跑，建议尽早完成报名。";
+    }
+  })();
+
+  $("copyBtn").addEventListener("click", async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; }
+    catch(e){
+      const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+      ok = document.execCommand("copy"); document.body.removeChild(ta);
+    }
+    toast(ok ? "已复制，可直接发给客户" : "复制失败，请手动选择");
+  });
+  $("printBtn").addEventListener("click", () => window.print());
+
+  compute();
+})();
+</script>
+
+
+</body>
+</html>
